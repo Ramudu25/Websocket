@@ -1,0 +1,41 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>hello</h1>
+    <div >
+        <input type="text" id="msginput">
+    </div>
+    <div id="sendbtn">
+        <button>Send</button>
+
+    </div>
+    <div id="msgbox">
+        message
+
+    </div>
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+
+    <script>
+        const socket = io("http://localhost:4000");
+        const sendBtn=document.getElementById("sendbtn");
+        const msginput=document.getElementById("msginput");
+        const msgbox=document.getElementById("msgbox");
+
+        sendBtn.addEventListener("click",()=>{
+            socket.emit("frontendmsg",msginput.value)
+        })
+        socket.on("backendmsg",(msg)=>{
+            const p=document.createElement('p');
+            p.textContent=msg;
+            msgbox.appendChild(p)
+        })
+
+    </script>
+    
+</body>
+</html> -->
